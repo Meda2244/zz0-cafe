@@ -3,7 +3,7 @@ const app = require("./app")
 const connectDB = require("./config/connectDB")
 
 
-connectDB ()
+connectDB().catch(() => process.exit(1))
 
 const port = process.env.PORT || 5000
 

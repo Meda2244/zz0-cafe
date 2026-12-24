@@ -8,6 +8,13 @@ Node.js / Express 5 / MongoDB (Mongoose) backend for Zz0 Café.
 3. Seed sample data (resets `menus`, `users`, and `reviews`): `npm run seed`
 4. Start the server: `npm start` (runs on `http://localhost:5000`)
 
+## Deployment
+
+### Vercel
+- Root Directory: `zz0-api`
+- Environment variables: `DATABASE_URL`, `JWT_SECRET`, `ENVIRONMENT=production`
+- Vercel auto-detects the Express app in `app.js`; `config/connectDB.js` caches the connection and `app.js` awaits it before handling requests (safe for serverless cold starts).
+
 ## Structure
 - `features/<name>` — one folder per domain (`auth`, `users`, `menu`, `cart`, `orders`, `reservations`, `reviews`), each with `*.route.js`, `*.controller.js`, `*.service.js` and `*.model.js`
 - `middlewares` — `auth`, `optionalAuth`, `role`, and the global error handler

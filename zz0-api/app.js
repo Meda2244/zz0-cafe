@@ -10,6 +10,7 @@ const usersRouter = require("./features/users/users.route");
 const ordersRouter = require("./features/orders/orders.route");
 const reviewsRouter = require("./features/reviews/reviews.route");
 const globalError = require("./middlewares/globalError");
+const connectDB = require("./config/connectDB");
 const app = express()
 
 app.set("query parser","extended")
@@ -26,6 +27,17 @@ app.use((req,res,next) =>{
     res.setHeader("Access-Control-Allow-Methods","GET,POST,PATCH,DELETE,OPTIONS")
     if(req.method == "OPTIONS") return res.sendStatus(204)
     next()
+})
+
+// Every request waits for the (cached) database connection. This keeps
+// serverless deployments on Vercel working on cold starts as well as locally.
+app.use(async (req,res,next) =>{
+    try{
+        await connectDB()
+        next()
+    }catch(error){
+        next(error)
+    }
 })
 
 app.get("/" ,(req,res) =>{

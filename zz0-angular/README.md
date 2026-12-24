@@ -11,7 +11,15 @@ Angular 22 frontend for Zz0 Café, connected to `zz0-api` at `http://localhost:5
 ```bash
 npm run build
 ```
-Build output is saved in `dist/zz0-angular`.
+Build output is saved in `dist/zz0-angular/browser`.
+
+## Deployment (Cloudflare Pages)
+- Root Directory: `zz0-angular`
+- Build command: `npm run build`
+- Build output directory: `dist/zz0-angular/browser`
+- Node version: `22` (see `.nvmrc`)
+- Set the deployed API URL in `src/environments/environment.prod.ts` (production builds swap it in for `environment.ts`; `ng serve` keeps using `http://localhost:5000`).
+- `public/_redirects` contains `/* /index.html 200` for client-side routing.
 
 ## Structure
 - `src/app/pages` — route pages grouped by area (`auth`, `admin`, `menu`, `cart`, `checkout`, `reservations`, `reviews`, `summary`, `user`, `home`, `about`, `error`)

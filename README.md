@@ -40,6 +40,20 @@ Account credentials are not stored in this repository. `seed.js` creates the adm
 
 Import `zz0-api/zz0-localhost-5000.postman_collection.json` into Postman. Every request points directly to `http://localhost:5000` and the collection saves returned tokens/ids automatically. Before running it, fill in the collection variables with your own seeded accounts (`userEmail`, `userPassword`, `adminEmail`, `adminPassword`, plus `newUserEmail` / `newUserPassword` / `newPassword` for the auth flow).
 
+## Deployment
+
+### API — Vercel
+- Import the repository with **Root Directory** set to `zz0-api`.
+- Environment variables: `DATABASE_URL`, `JWT_SECRET`, `ENVIRONMENT=production`.
+- Vercel detects the Express app in `app.js`. The database connection is cached in `config/connectDB.js` and ensured per request in `app.js` so cold starts on Vercel work.
+- Make sure MongoDB Atlas Network Access allows connections from Vercel (or `0.0.0.0/0` during testing).
+
+### Frontend — Cloudflare Pages
+- Import the repository with **Root Directory** set to `zz0-angular`.
+- Build command: `npm run build` — Output directory: `dist/zz0-angular/browser` — Node version: `22` (`.nvmrc`).
+- Put your Vercel API URL in `src/environments/environment.prod.ts` (production builds replace `environment.ts` with it; local `ng serve` keeps using `http://localhost:5000`).
+- `public/_redirects` provides the SPA fallback to `index.html`.
+
 ## Notes
 
 - There is no real mail server, so signup confirmation OTP codes and password reset tokens are returned in the API response and shown in the demo UI.
