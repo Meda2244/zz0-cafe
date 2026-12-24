@@ -1,3 +1,3 @@
 export const environment = {
-  apiLink: 'https://YOUR-VERCEL-API-URL'
+  apiLink: 'https://zz0-api.vercel.app'
 };
