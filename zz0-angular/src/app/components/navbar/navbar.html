@@ -1,0 +1,32 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" routerLink="/home" aria-label="Zz0 Cafe home">
+      <b>Zz0</b><i>CAFÉ</i>
+    </a>
+
+    <nav class="nav-pill">
+      <button routerLink="/home" routerLinkActive="active">Home</button>
+      <button routerLink="/menu" routerLinkActive="active">Menu</button>
+      <button routerLink="/reservations" routerLinkActive="active">Reservation</button>
+      <button routerLink="/reviews" routerLinkActive="active">Reviews</button>
+      <button routerLink="/about" routerLinkActive="active">About</button>
+      <button routerLink="/summary" routerLinkActive="active">Summary</button>
+    </nav>
+
+    <div class="header-right">
+      <app-theme-toggle />
+
+      <button class="pill-btn" type="button" (click)="cart.toggle()">Cart ({{ cart.count() }})</button>
+
+      @if (authService.isLogged()) {
+        @if (authService.getRole() === 'admin') {
+          <a class="pill-btn" routerLink="/admin/dashboard">Admin</a>
+        }
+        <a class="pill-btn user-name" routerLink="/me">{{ authService.getUser()?.name }}</a>
+        <button class="pill-btn dark" type="button" (click)="logout()">Log out</button>
+      } @else {
+        <a class="pill-btn dark" routerLink="/auth/login">Sign in</a>
+      }
+    </div>
+  </div>
+</header>

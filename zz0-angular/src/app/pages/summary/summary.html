@@ -1,0 +1,76 @@
+<div class="wrap page-head">
+  <p class="eyebrow">Your history</p>
+  <h1>Summary</h1>
+  <p class="sub">Every placed order and reserved table in one place.</p>
+</div>
+
+<div class="wrap">
+  <div class="sum-grid">
+    <div class="sum-panel">
+      <h3>My order</h3>
+      <p class="sub">What is in the cart right now</p>
+      @if (cart.items().length) {
+        @for (line of cart.items(); track line.key) {
+          <div class="rec-line">
+            <span class="qty-badge">{{ line.qty }}&times;</span>
+            <span class="nm">{{ line.name }}</span>
+            <span class="amt">EGP {{ line.price * line.qty }}</span>
+          </div>
+        }
+        <p class="rec-total">Total EGP {{ cart.total() }}</p>
+        <div class="bk-actions" style="margin-top:10px">
+          <a class="btn dark sm" routerLink="/checkout">Checkout</a>
+          <button class="btn line sm" type="button" (click)="cart.clear()">Clear the cart</button>
+        </div>
+      } @else {
+        <div class="rec-empty">The cart is empty. <a routerLink="/menu">Open the menu</a></div>
+      }
+    </div>
+
+    <div class="sum-panel">
+      <h3>My reservations</h3>
+      <p class="sub">Tables you have booked</p>
+      @if (reservations.mine().length) {
+        @for (booking of reservations.mine(); track booking.reference) {
+          <div class="rec">
+            <span class="rec-id">{{ booking.reference }}</span> &middot; {{ booking.zone }} ({{ booking.party }} guests)<br>
+            <b>Guest:</b> {{ booking.name }}<br>
+            <b>Schedule:</b> {{ booking.date }} at {{ booking.slot }}<br>
+            <b>Status:</b> {{ booking.status }}
+            @if (booking.status !== 'cancelled') {
+              <button class="mini-link" type="button" (click)="cancel(booking.reference)">Cancel booking</button>
+            }
+          </div>
+        }
+      } @else {
+        <div class="rec-empty">No tables booked yet. <a routerLink="/reservations">Book one</a></div>
+      }
+    </div>
+  </div>
+
+  <div class="sum-panel" style="margin-top:18px">
+    <h3>Look up a booking</h3>
+    <p class="sub">Booked as a guest or lost your reference? Enter it here.</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <div class="field" style="margin:0;flex:1;min-width:200px">
+        <input type="text" placeholder="ZZ0-XXXXX" aria-label="Booking reference"
+          [ngModel]="lookupRef()" (ngModelChange)="lookupRef.set($event)" (keyup.enter)="lookup()">
+      </div>
+      <button class="btn dark sm" type="button" (click)="lookup()" [disabled]="looking()">
+        {{ looking() ? 'Looking...' : 'Find booking' }}
+      </button>
+    </div>
+    @if (lookupError()) { <p class="err" style="margin-top:10px">{{ lookupError() }}</p> }
+    @if (found(); as booking) {
+      <div class="rec" style="margin-top:14px">
+        <span class="rec-id">{{ booking.reference }}</span> &middot; {{ booking.zone }} ({{ booking.party }} guests)<br>
+        <b>Guest:</b> {{ booking.name }}<br>
+        <b>Schedule:</b> {{ booking.date }} at {{ booking.slot }}<br>
+        <b>Status:</b> {{ booking.status }}
+        @if (booking.status !== 'cancelled') {
+          <button class="mini-link" type="button" (click)="cancel(booking.reference)">Cancel booking</button>
+        }
+      </div>
+    }
+  </div>
+</div>

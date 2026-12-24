@@ -1,0 +1,29 @@
+<p class="eyebrow">New here</p>
+<h1>Create account</h1>
+<p class="sub">One account for the menu, the cart and your tables.</p>
+
+<form (submit)="onSubmit($event)">
+  <div class="field">
+    <label for="name">Full name</label>
+    <input id="name" type="text" placeholder="Hamida Ashraf" [formField]="signupForm.name">
+    @if (showError(signupForm.name())) { <span class="err">{{ signupForm.name().errors()[0].message }}</span> }
+  </div>
+
+  <div class="field">
+    <label for="email">Email</label>
+    <input id="email" type="email" placeholder="you@example.com" [formField]="signupForm.email">
+    @if (showError(signupForm.email())) { <span class="err">{{ signupForm.email().errors()[0].message }}</span> }
+  </div>
+
+  <div class="field">
+    <label for="password">Password</label>
+    <input id="password" type="password" placeholder="8 characters, one number" [formField]="signupForm.password">
+    @if (showError(signupForm.password())) { <span class="err">{{ signupForm.password().errors()[0].message }}</span> }
+  </div>
+
+  <button class="btn dark block" type="submit">Create account</button>
+
+  <div class="auth-links">
+    <a routerLink="/auth/login">I already have an account</a>
+  </div>
+</form>

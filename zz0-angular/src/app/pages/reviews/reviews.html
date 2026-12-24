@@ -1,0 +1,74 @@
+<div class="wrap page-head">
+  <p class="eyebrow">Reviews</p>
+  <h1>What customers say</h1>
+  <p class="sub">Feedback from the regulars who keep the corner table busy.</p>
+</div>
+
+<div class="wrap">
+  <div class="review-summary">
+    <span class="rating-big">{{ reviews.count() ? reviews.average() : '—' }}</span>
+    <div>
+      <p style="font-size:11.5px;color:var(--muted)">
+        @if (reviews.count()) {
+          Average of {{ reviews.count() }} {{ reviews.count() === 1 ? 'review' : 'reviews' }}
+        } @else {
+          Be the first to share a review
+        }
+      </p>
+    </div>
+  </div>
+
+  <div class="sum-panel" style="margin-bottom:26px">
+    <h3>Leave a review</h3>
+    <p class="sub">Saved directly to our guestbook</p>
+    <form (submit)="submit($event)" style="display:grid;gap:14px">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px">
+        <div class="field">
+          <label for="rev-name">Name</label>
+          <input id="rev-name" type="text" placeholder="Your name" [value]="name()" (input)="name.set($any($event.target).value)">
+        </div>
+        <div class="field">
+          <label for="rev-since">Visiting as (optional)</label>
+          <input id="rev-since" type="text" placeholder="e.g. Regular since 2024" [value]="since()" (input)="since.set($any($event.target).value)">
+        </div>
+        <div class="field">
+          <label for="rev-rating">Rating</label>
+          <select id="rev-rating" [value]="rating()" (change)="setRating(+$any($event.target).value)">
+            @for (s of stars; track s) {
+              <option [value]="s">{{ s }} / 5</option>
+            }
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="rev-text">Your review</label>
+        <textarea id="rev-text" rows="3" placeholder="Tell us about your coffee or visit..." [value]="text()" (input)="text.set($any($event.target).value)"></textarea>
+      </div>
+      <div>
+        <button class="btn dark" type="submit" [disabled]="saving()">{{ saving() ? 'Saving...' : 'Post review' }}</button>
+      </div>
+    </form>
+  </div>
+
+  @if (reviews.items().length) {
+    <div class="reviews">
+      @for (review of reviews.items(); track review._id) {
+        <article class="review">
+          <div class="stars" [attr.aria-label]="review.rating + ' out of 5 stars'" style="color:var(--accent);letter-spacing:2px">{{ starLine(review.rating) }}</div>
+          <blockquote>“{{ review.text }}”</blockquote>
+          <div class="who" style="justify-content:space-between">
+            <div style="display:flex;align-items:center;gap:11px">
+              <div class="avatar">{{ review.name[0] }}</div>
+              <div><b>{{ review.name }}</b><span>{{ review.since }}</span></div>
+            </div>
+            @if (authService.isLogged() && authService.getRole() === 'admin') {
+              <button class="mini-link" type="button" (click)="remove(review._id)">Delete</button>
+            }
+          </div>
+        </article>
+      }
+    </div>
+  } @else {
+    <div class="rec-empty">No reviews yet.</div>
+  }
+</div>

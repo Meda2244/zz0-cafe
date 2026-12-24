@@ -1,0 +1,5 @@
+<div class="pm-body">
+  <p class="eyebrow">Edit item</p>
+  <h2>{{ item()?.name }}</h2>
+  <app-menu-form [initial]="item()" (submitted)="update($event)"></app-menu-form>
+</div>

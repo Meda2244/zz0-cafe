@@ -1,0 +1,7 @@
+<div class="chips">
+  @for (one of cats; track one.id) {
+    <button type="button" class="chip" [class.active]="menu.cat() === one.id" (click)="menu.setCat(one.id)">
+      <i>{{ one.num }}</i>{{ one.name }}
+    </button>
+  }
+</div>

@@ -1,0 +1,114 @@
+<div class="wrap page-head">
+  <p class="eyebrow">02 — Reservations</p>
+  <h1>Book it <em>for real.</em></h1>
+  <p class="sub">A table, the back room, a class at the brew bar, or a desk for the day. Live availability, and a reference you can manage later.</p>
+</div>
+
+<div class="wrap bk-shell">
+  <div class="bk-main">
+    <ol class="bk-steps">
+      @for (label of steps; track label; let i = $index) {
+        <li class="bk-step" [class.on]="step() === i + 1" [class.done]="step() > i + 1">
+          <b>{{ i + 1 }}</b>{{ label }}
+        </li>
+      }
+    </ol>
+
+    <div class="bk-stage">
+      @if (step() === 1) {
+        <p class="bk-kicker">Step 01 &middot; When</p>
+        <h2>Pick a day <em>and an hour.</em></h2>
+        <p class="bk-lede">Tables are held for fifteen minutes past your slot.</p>
+
+        <div class="bk-block">
+          <div class="bk-field">
+            <label>Day</label>
+            <input type="date" [value]="date()" (change)="setDate($any($event.target).value)">
+          </div>
+          <div class="bk-party">
+            <button type="button" (click)="changeParty(-1)">&minus;</button>
+            <b>{{ party() }} guests</b>
+            <button type="button" (click)="changeParty(1)">+</button>
+          </div>
+        </div>
+
+        <button class="btn dark sm" type="button" (click)="when()">Check availability</button>
+
+        @if (availability(); as open) {
+          <div class="bk-block">
+            @for (one of open.slots; track one.slot) {
+              <button class="bk-slot" type="button" [class.on]="slot() === one.slot"
+                [disabled]="!one.tablesLeft" (click)="setSlot(one.slot)">
+                {{ one.slot }}<small>{{ one.tablesLeft ? one.tablesLeft + ' tables' : 'full' }}</small>
+              </button>
+            }
+          </div>
+        }
+
+        <div class="bk-actions">
+          <button class="btn dark" type="button" (click)="toDetails()">Continue</button>
+        </div>
+      }
+
+      @if (step() === 2) {
+        <p class="bk-kicker">Step 02 &middot; Who is coming</p>
+        <h2>Details, so we know <em>who to expect.</em></h2>
+        <p class="bk-lede">We only use these to hold the booking and to reach you if the day changes.</p>
+
+        <div class="bk-block bk-grid2">
+          <div class="bk-field"><label>Full name</label>
+            <input type="text" [value]="name()" (input)="name.set($any($event.target).value)" placeholder="Hamida Ashraf"></div>
+          <div class="bk-field"><label>Mobile number</label>
+            <input type="tel" [value]="phone()" (input)="phone.set($any($event.target).value)" placeholder="010 1234 5678"></div>
+          <div class="bk-field full"><label>Email</label>
+            <input type="email" [value]="email()" (input)="email.set($any($event.target).value)" placeholder="you@example.com"></div>
+          <div class="bk-field full"><label>Anything we should know</label>
+            <input type="text" [value]="notes()" (input)="notes.set($any($event.target).value)" placeholder="Window seat, quiet corner…"></div>
+        </div>
+
+        <div class="bk-actions">
+          <button class="bk-back" type="button" (click)="step.set(1)">&larr; Back</button>
+          <button class="btn dark" type="button" (click)="step.set(3)">Continue</button>
+        </div>
+      }
+
+      @if (step() === 3) {
+        <p class="bk-kicker">Step 03 &middot; Confirm</p>
+        <h2>Nothing to pay <em>today.</em></h2>
+        <p class="bk-lede">Confirm it and we will hold your table for 15 minutes.</p>
+
+        <div class="bk-done-grid">
+          <div><small>When</small><b class="big">{{ date() }}</b></div>
+          <div><small>Time</small><b class="big">{{ slot() }}</b></div>
+          <div><small>Party</small><b>{{ party() }} guests</b></div>
+          <div><small>Name</small><b>{{ name() || 'Guest' }}</b></div>
+        </div>
+
+        <div class="bk-actions">
+          <button class="bk-back" type="button" (click)="step.set(2)">&larr; Back</button>
+          <button class="btn dark" type="button" [disabled]="saving()" (click)="confirm()">
+            {{ saving() ? 'Booking…' : 'Confirm booking' }}
+          </button>
+        </div>
+      }
+
+      @if (step() === 4 && done(); as booking) {
+        <p class="bk-kicker">Confirmed &middot; {{ booking.reference }}</p>
+        <h2>You are booked. <em>See you soon.</em></h2>
+        <div class="bk-done">
+          <div class="bk-ref">{{ booking.reference }}</div>
+          <p class="bk-lede">Show this reference at the counter, or look it up any time under Summary.</p>
+          <div class="bk-done-grid">
+            <div><small>When</small><b class="big">{{ booking.date }}</b></div>
+            <div><small>Time</small><b class="big">{{ booking.slot }}</b></div>
+            <div><small>Table</small><b>Table {{ booking.table }} &middot; {{ booking.party }} guests</b></div>
+            <div><small>Status</small><b>Confirmed</b></div>
+          </div>
+        </div>
+        <div class="bk-actions">
+          <button class="btn dark" type="button" (click)="again()">Book something else</button>
+        </div>
+      }
+    </div>
+  </div>
+</div>

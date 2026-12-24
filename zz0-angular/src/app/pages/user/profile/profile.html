@@ -1,0 +1,48 @@
+<div class="wrap page-head">
+  <p class="eyebrow">My account</p>
+  @if (profile(); as me) {
+    <h1>{{ me.name }}</h1>
+    <p class="sub">{{ me.email }} · {{ me.role }}</p>
+  } @else {
+    <h1>My account</h1>
+    <p class="sub">Loading…</p>
+  }
+</div>
+<div class="wrap">
+  <div class="sum-panel">
+    <h3>My bookings</h3>
+    <p class="sub">Tables you have booked from this account</p>
+    @if (reservations.mine().length) {
+      @for (booking of reservations.mine(); track booking.reference) {
+        <div class="rec">
+          <span class="rec-id">{{ booking.reference }}</span> &middot; {{ booking.zone }} ({{ booking.party }} guests)<br>
+          <b>Schedule:</b> {{ booking.date }} at {{ booking.slot }}<br>
+          <b>Status:</b> {{ booking.status }}
+          @if (booking.status !== 'cancelled') {
+            <button class="mini-link" type="button" (click)="cancel(booking.reference)">Cancel booking</button>
+          }
+        </div>
+      }
+    } @else {
+      <div class="rec-empty">No tables booked yet. <a routerLink="/reservations">Book one</a></div>
+    }
+    <a class="btn line sm" style="margin-top:12px" routerLink="/summary">Open the summary</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="sum-panel">
+    <h3>My orders</h3>
+    <p class="sub">Orders you placed from this account</p>
+    @if (orders.mine().length) {
+      @for (order of orders.mine(); track order._id) {
+        <div class="rec-line">
+          <span class="nm"><b>{{ order.orderNumber }}</b> · {{ order.createdAt | date:'d MMM, HH:mm' }} · {{ order.status }}</span>
+          <span class="amt">EGP {{ order.total }}</span>
+        </div>
+      }
+    } @else {
+      <div class="rec-empty">No orders yet. <a routerLink="/menu">Open the menu</a></div>
+    }
+  </div>
+</div>

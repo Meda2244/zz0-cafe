@@ -1,0 +1,73 @@
+<div class="hero">
+  <div class="hero-media"><img src="assets/hero-poster.webp" alt=""></div>
+  <span class="hero-ghost">Zz0</span>
+  <div class="hero-inner">
+    <p class="eyebrow">00 — Zamalek, Cairo</p>
+    <h1>Slow mornings, warm cups, a corner that stays <em>yours.</em></h1>
+    <p class="sub">A small specialty coffee house in Zamalek. House-roasted beans, pastry baked at dawn, and a room built for staying a little longer.</p>
+    <div class="hero-actions">
+      <a class="btn cream" routerLink="/menu">Explore the Menu</a>
+      <a class="btn ghost" routerLink="/reservations">Reserve a Table</a>
+    </div>
+  </div>
+  <div class="hero-badge"><span class="dot"></span> Open now · till 11 PM</div>
+</div>
+
+<div class="strip">
+  <div class="wrap strip-inner">
+    <div class="strip-item"><span><b>House roast</b> · roasted in Cairo</span></div>
+    <div class="strip-item"><span><b>Open daily</b> · 8 AM to 11 PM</span></div>
+    <div class="strip-item"><span><b>24 seats</b> · window nooks &amp; patio</span></div>
+    <div class="strip-item"><span><b>Baked at dawn</b> · fresh pastry daily</span></div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Single origin · pulled to order</p>
+        <h2>Signature picks</h2>
+        <p class="sub">The four cups we make most often, and the pastry that goes with them.</p>
+      </div>
+      <a class="link-more" routerLink="/menu">See the whole menu &rarr;</a>
+    </div>
+
+    <div class="grid">
+      @for (item of featured(); track item.id) {
+        <article class="card">
+          <div class="card-media">
+            <img [src]="item.img" [alt]="item.name">
+            <button class="qa" type="button" (click)="menu.open(item)" aria-label="Quick add">+</button>
+          </div>
+          <div class="card-body">
+            <div class="card-top"><h3>{{ item.name }}</h3><span class="price">EGP {{ item.price }}</span></div>
+            <p class="desc">{{ item.desc }}</p>
+            <div class="card-actions">
+              <button class="btn line sm" type="button" (click)="menu.open(item)">Details</button>
+              <button class="btn dark sm" type="button" (click)="cart.add(item)">+ Cart</button>
+            </div>
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap story">
+    <div class="story-copy">
+      <p class="eyebrow">01 — The room</p>
+      <h2>A room built around the cup.</h2>
+      <p class="sub">Zz0 started in 2019 as a two-table counter off Shagaret El Dor. We roast in small batches every Tuesday, bake laminated dough overnight, and keep the music low enough to talk over.</p>
+      <p class="sub">Everything on the menu is made to order. If you want your flat white in a glass, your pastry warmed, or your cold brew undiluted, say so at the bar.</p>
+    </div>
+    <div class="story-stats">
+      <div><b>2019</b><small>Since</small></div>
+      <div><b>4</b><small>Menu categories</small></div>
+      <div><b>4.9</b><small>Average rating</small></div>
+    </div>
+  </div>
+</section>
+
+<app-product-panel />

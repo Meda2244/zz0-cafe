@@ -1,0 +1,30 @@
+<p class="eyebrow">One more step</p>
+<h1>Confirm your email</h1>
+<p class="sub">We sent a six digit code to your email. It works for ten minutes.</p>
+
+@if (devOtp()) {
+  <p class="sub" style="margin-top:8px">
+    Mail is not connected in this demo, so your code is <b>{{ devOtp() }}</b>.
+  </p>
+}
+
+<form (submit)="onSubmit($event)">
+  <div class="field">
+    <label for="email">Email</label>
+    <input id="email" type="email" [formField]="confirmForm.email">
+    @if (showError(confirmForm.email())) { <span class="err">{{ confirmForm.email().errors()[0].message }}</span> }
+  </div>
+
+  <div class="field">
+    <label for="otp">Code</label>
+    <input id="otp" type="text" placeholder="123456" [formField]="confirmForm.confirmOTP">
+    @if (showError(confirmForm.confirmOTP())) { <span class="err">{{ confirmForm.confirmOTP().errors()[0].message }}</span> }
+  </div>
+
+  <button class="btn dark block" type="submit">Confirm</button>
+
+  <div class="auth-links">
+    <button class="mini-link" type="button" (click)="resendOtp()">Send a new code</button>
+    <a routerLink="/auth/login">Sign in</a>
+  </div>
+</form>

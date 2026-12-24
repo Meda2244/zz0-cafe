@@ -1,0 +1,9 @@
+<div class="pm-body">
+  <p class="eyebrow">Delete</p>
+  <h2>Remove {{ item()?.name }}?</h2>
+  <p class="desc">It goes off the menu straight away.</p>
+  <div class="bk-actions">
+    <button class="bk-back" type="button" (click)="activeModal.dismiss()">&larr; Keep it</button>
+    <button class="btn dark" type="button" (click)="remove()">Delete</button>
+  </div>
+</div>

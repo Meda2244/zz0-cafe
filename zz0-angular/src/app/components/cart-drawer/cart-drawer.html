@@ -1,0 +1,41 @@
+<div class="overlay" [class.open]="cart.open()" (click)="cart.close()"></div>
+
+<aside class="drawer" [class.open]="cart.open()">
+  <div class="drawer-head">
+    <h2>Your Cart</h2>
+    <button class="icon-btn" type="button" (click)="cart.close()" aria-label="Close cart">&#10005;</button>
+  </div>
+
+  <div class="drawer-body">
+    @if (cart.items().length) {
+      @for (line of cart.items(); track line.key) {
+        <div class="line-item">
+          <div class="li-main">
+            <h4>{{ line.name }}</h4>
+            <p>EGP {{ line.price }} each</p>
+          </div>
+          <div class="stepper">
+            <button type="button" (click)="cart.setQuantity(line, line.qty - 1)" aria-label="Remove one">&#8722;</button>
+            <b>{{ line.qty }}</b>
+            <button type="button" (click)="cart.setQuantity(line, line.qty + 1)" aria-label="Add one">+</button>
+          </div>
+          <button class="li-x" type="button" (click)="cart.remove(line)" aria-label="Remove item">&#10005;</button>
+        </div>
+      }
+    } @else {
+      <div class="drawer-empty">
+        <h3>Your cart is empty</h3>
+        <p style="font-size:12px">Add a cup from the menu and it will show up here.</p>
+        <a class="btn dark sm" routerLink="/menu" (click)="cart.close()">Browse the menu</a>
+      </div>
+    }
+  </div>
+
+  <div class="drawer-foot">
+    <div class="totals"><span>Items</span><span>{{ cart.count() }}</span></div>
+    <div class="totals"><span>Subtotal</span><span>EGP {{ cart.total() }}</span></div>
+    <div class="totals grand"><span>Total payable</span><span>EGP {{ cart.total() }}</span></div>
+    <a class="btn dark block" style="margin-top:14px" routerLink="/checkout" (click)="cart.close()">Place order</a>
+    <a class="btn line block" style="margin-top:8px" routerLink="/cart" (click)="cart.close()">View cart</a>
+  </div>
+</aside>

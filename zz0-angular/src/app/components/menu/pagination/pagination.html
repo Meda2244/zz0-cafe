@@ -1,0 +1,6 @@
+<ngb-pagination
+  [collectionSize]="menu.filtered().length"
+  [page]="menu.page()"
+  (pageChange)="menu.page.set($event)"
+  [pageSize]="menu.limit()"
+/>

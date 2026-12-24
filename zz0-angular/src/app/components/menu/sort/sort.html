@@ -1,0 +1,10 @@
+<div class="field">
+  <label for="sort">Sort</label>
+  <select id="sort" [ngModel]="menu.sort()" (ngModelChange)="menu.setSort($event)">
+    <option value="">No sorting</option>
+    <option value="name">Name (A - Z)</option>
+    <option value="-name">Name (Z - A)</option>
+    <option value="price">Price (low to high)</option>
+    <option value="-price">Price (high to low)</option>
+  </select>
+</div>

@@ -1,0 +1,24 @@
+<p class="eyebrow">Welcome back</p>
+<h1>Sign in</h1>
+<p class="sub">Your table, your cart, your bookings.</p>
+
+<form (submit)="onSubmit($event)">
+  <div class="field">
+    <label for="email">Email</label>
+    <input id="email" type="email" placeholder="you@example.com" [formField]="loginForm.email">
+    @if (showError(loginForm.email())) { <span class="err">{{ loginForm.email().errors()[0].message }}</span> }
+  </div>
+
+  <div class="field">
+    <label for="password">Password</label>
+    <input id="password" [type]="showPassword() ? 'text' : 'password'" placeholder="••••••" [formField]="loginForm.password">
+    @if (showError(loginForm.password())) { <span class="err">{{ loginForm.password().errors()[0].message }}</span> }
+  </div>
+
+  <button class="btn dark block" type="submit">Sign in</button>
+
+  <div class="auth-links">
+    <a routerLink="/auth/signup">Create account</a>
+    <a routerLink="/auth/forget-password">Forgot password</a>
+  </div>
+</form>

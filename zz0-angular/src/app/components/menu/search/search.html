@@ -1,0 +1,4 @@
+<div class="field">
+  <label for="search">Search</label>
+  <input id="search" type="text" placeholder="Search the menu..." [ngModel]="menu.search()" (ngModelChange)="menu.setSearch($event)">
+</div>

@@ -1,0 +1,40 @@
+<div class="wrap page-head">
+  <p class="eyebrow">01 — The menu</p>
+  <h1>Our Menu</h1>
+  <p class="sub">Everything is made to order. Prices in Egyptian pounds, tax included.</p>
+</div>
+
+<app-category-hero />
+
+<div class="wrap">
+  <div class="menu-toolbar">
+    <div class="filters" style="display:flex;gap:12px;flex-wrap:wrap">
+      <app-filter />
+      <app-sort />
+      <app-search />
+    </div>
+  </div>
+
+  <p class="count-line">{{ menu.filtered().length }} items</p>
+
+  @if (menu.loading()) {
+    <p class="muted">Loading the menu…</p>
+  }
+
+  <div class="grid">
+    @for (item of menu.list(); track item.id) {
+      <app-card [item]="item">
+        <button class="btn line sm" type="button" (click)="menu.open(item)">Details</button>
+        <button class="btn dark sm" type="button" (click)="cart.add(item)">+ Cart</button>
+      </app-card>
+    } @empty {
+      <div class="empty"><h3>No matches</h3><p>Try another word, or pick a different category.</p></div>
+    }
+  </div>
+
+  @if (menu.filtered().length > menu.limit()) {
+    <div style="display:flex;justify-content:center;margin-top:24px"><app-pagination /></div>
+  }
+</div>
+
+<app-product-panel />

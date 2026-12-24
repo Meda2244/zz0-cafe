@@ -1,0 +1,31 @@
+<div class="wrap page-head center">
+  @if (loading()) {
+    <p class="eyebrow">Processing</p>
+    <h1>Placing your order…</h1>
+    <p class="sub">Please wait a moment while we confirm it with the café.</p>
+  } @else if (failed()) {
+    <p class="eyebrow">Order not placed</p>
+    <h1>We could not place your order.</h1>
+    <p class="sub">Make sure your cart has items and you are signed in, then try again.</p>
+  } @else {
+    <p class="eyebrow">Order placed</p>
+    <h1>Thank you, your order is confirmed.</h1>
+    <p class="sub">The cafe has your order and will have it ready at the counter.</p>
+  }
+</div>
+
+<div class="wrap">
+  @if (!loading() && !failed()) {
+    <div class="bk-sheet" style="max-width:460px;margin:0 auto">
+      <div class="totals"><span>Order number</span><span>{{ orderNumber() || '—' }}</span></div>
+      <div class="totals"><span>Items</span><span>{{ itemsCount() }}</span></div>
+      <div class="totals grand"><span>Total</span><span>EGP {{ total() }}</span></div>
+    </div>
+  }
+  <div class="bk-actions" style="justify-content:center;margin-top:18px">
+    @if (failed()) {
+      <a class="btn line" routerLink="/cart">Back to cart</a>
+    }
+    <a class="btn dark" routerLink="/menu">Continue shopping</a>
+  </div>
+</div>

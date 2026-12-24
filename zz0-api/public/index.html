@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zz0 Café API</title>
+    <style>
+        body { font-family: system-ui, -apple-system, sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; color: #2b2229; background: #fbf8f6; }
+        h1 { margin-bottom: 8px; }
+        p { color: #6b5b4e; }
+        ul { list-style: none; padding: 0; display: grid; gap: 10px; }
+        li { background: #fff; border: 1px solid rgba(43,34,41,.12); border-radius: 10px; padding: 12px 16px; }
+        a { color: #c25e79; text-decoration: none; font-weight: 600; }
+        code { background: #efe7ea; padding: 2px 6px; border-radius: 5px; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <h1>Zz0 Café API</h1>
+    <p>Server is running. Main routes:</p>
+    <ul>
+        <li><a href="/menu">/menu</a> — Menu items (public)</li>
+        <li><a href="/reviews">/reviews</a> — Customer reviews (public GET/POST)</li>
+        <li><a href="/reservations/availability?date=2026-12-24">/reservations/availability</a> — Table availability (public)</li>
+        <li><code>/cart/:deviceId</code> — Shopping cart</li>
+        <li><code>/orders</code> — Orders (auth required)</li>
+        <li><code>/auth</code> — Authentication &amp; profile</li>
+        <li><code>/users</code> — Users (admin only)</li>
+    </ul>
+</body>
+</html>

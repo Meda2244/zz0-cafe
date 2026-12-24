@@ -1,0 +1,52 @@
+@if (item(); as p) {
+  <div class="overlay open" (click)="close()"></div>
+  <div class="modal open" role="dialog">
+    <button class="modal-close" type="button" (click)="close()" aria-label="Close">&#10005;</button>
+    <div class="product-modal">
+      <div class="pm-media">
+        <div class="pm-tile"><img [src]="p.img" [alt]="p.name"></div>
+      </div>
+      <div class="pm-body">
+        <span class="chip-cat">{{ p.cat }}</span>
+        <h2>{{ p.name }}</h2>
+        <p class="pm-price">EGP {{ price() }}</p>
+        <p class="desc">{{ p.desc }}</p>
+        <div class="spec-box">
+          @for (spec of p.specs; track spec) { <span>{{ spec }}</span> }
+        </div>
+
+        <div class="pm-custom">
+          @if (p.sizes?.length) {
+            <div class="pm-crow">
+              <span class="pm-lab">Size</span>
+              <div class="seg">
+                @for (one of p.sizes; track one.id) {
+                  <button type="button" [class.on]="size() === one.id" (click)="setSize(one.id)">
+                    {{ one.name }}{{ one.extra ? ' +' + one.extra : '' }}
+                  </button>
+                }
+              </div>
+            </div>
+          }
+          @if (p.extras?.length) {
+            <div class="pm-crow">
+              <span class="pm-lab">Extras</span>
+              <div class="seg">
+                @for (one of p.extras; track one.id) {
+                  <button type="button" [class.on]="extras().includes(one.id)" (click)="toggleExtra(one.id)">
+                    {{ one.name }} +{{ one.extra }}
+                  </button>
+                }
+              </div>
+            </div>
+          }
+        </div>
+
+        <div class="pm-actions">
+          <button class="btn dark" type="button" (click)="add()">Add to order</button>
+          <button class="btn line" type="button" (click)="close()">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+}

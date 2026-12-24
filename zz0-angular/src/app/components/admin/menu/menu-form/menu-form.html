@@ -1,0 +1,33 @@
+<form (ngSubmit)="onSubmit()">
+  <div class="field">
+    <label for="name">Name</label>
+    <input id="name" type="text" name="name" [(ngModel)]="form.name" placeholder="Signature Flat White">
+  </div>
+
+  <div class="field">
+    <label for="cat">Category</label>
+    <select id="cat" name="cat" [(ngModel)]="form.cat">
+      <option value="hot">hot</option>
+      <option value="iced">iced</option>
+      <option value="dessert">dessert</option>
+      <option value="bakery">bakery</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="price">Price</label>
+    <input id="price" type="number" name="price" [(ngModel)]="form.price">
+  </div>
+
+  <div class="field">
+    <label for="img">Image path</label>
+    <input id="img" type="text" name="img" [(ngModel)]="form.img">
+  </div>
+
+  <div class="field">
+    <label for="desc">Description</label>
+    <textarea id="desc" rows="3" name="desc" [(ngModel)]="form.desc"></textarea>
+  </div>
+
+  <button class="btn dark block" type="submit">Save</button>
+</form>

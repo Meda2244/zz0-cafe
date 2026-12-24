@@ -1,0 +1,1406 @@
+[
+  {
+    "id": 1,
+    "name": "Signature Flat White",
+    "cat": "hot",
+    "price": 95,
+    "desc": "Two ristretto shots under silky steamed milk, poured as a single rosetta. Our most-ordered cup, and the one we judge every new barista by.",
+    "specs": [
+      "Roast: House blend",
+      "Milk: Whole",
+      "Served 6 oz"
+    ],
+    "img": "assets/p-flatwhite.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 2,
+    "name": "Caramel Cream Latte",
+    "cat": "hot",
+    "price": 110,
+    "desc": "Espresso, burnt-sugar caramel we cook on Mondays, and cold whipped cream that sinks slowly through the cup.",
+    "specs": [
+      "Roast: Dark",
+      "Milk: Whole",
+      "Served 12 oz"
+    ],
+    "img": "assets/p-caramel.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 3,
+    "name": "Spanish Latte",
+    "cat": "hot",
+    "price": 105,
+    "desc": "Condensed milk stirred into a double shot, dusted with cinnamon at the bar. Sweet, thick, and best before ten in the morning.",
+    "specs": [
+      "Roast: Medium",
+      "Milk: Condensed",
+      "Served 10 oz"
+    ],
+    "img": "assets/p-spanish.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 4,
+    "name": "Cardamom Turkish Coffee",
+    "cat": "hot",
+    "price": 70,
+    "desc": "Finely ground coffee simmered twice with green cardamom in a copper cezve, served with a glass of water and one date.",
+    "specs": [
+      "Roast: Dark",
+      "No milk",
+      "Served 4 oz"
+    ],
+    "img": "assets/p-turkish.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 5,
+    "name": "Double Espresso",
+    "cat": "hot",
+    "price": 55,
+    "desc": "Two shots of this week’s roast, pulled short so the crema stays dense. Fifty-five pounds of pure punctuation.",
+    "specs": [
+      "Roast: Rotating",
+      "No milk",
+      "Served 2 oz"
+    ],
+    "img": "assets/p-espresso.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 6,
+    "name": "Cortado",
+    "cat": "hot",
+    "price": 75,
+    "desc": "Equal parts espresso and warm milk, four ounces. The cup our regulars order when they have somewhere to be.",
+    "specs": [
+      "Roast: Medium",
+      "Milk: Whole",
+      "Served 4 oz"
+    ],
+    "img": "assets/p-cortado.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 7,
+    "name": "Cappuccino",
+    "cat": "hot",
+    "price": 90,
+    "desc": "A shot, steamed milk and a cap of foam thick enough to hold the cocoa. Order it dry, wet, or however you take it.",
+    "specs": [
+      "Roast: Medium",
+      "Milk: Whole",
+      "Served 8 oz"
+    ],
+    "img": "assets/p-cappuccino.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 8,
+    "name": "Dark Mocha",
+    "cat": "hot",
+    "price": 115,
+    "desc": "Seventy percent chocolate melted into espresso, topped with steamed milk and a pinch of sea salt.",
+    "specs": [
+      "Roast: Dark",
+      "Milk: Whole",
+      "Served 10 oz"
+    ],
+    "img": "assets/p-mocha.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 9,
+    "name": "Pistachio Latte",
+    "cat": "hot",
+    "price": 125,
+    "desc": "House pistachio paste, espresso and steamed milk, finished with crushed Sicilian pistachios on the foam.",
+    "specs": [
+      "Roast: Medium",
+      "Milk: Whole",
+      "Served 10 oz"
+    ],
+    "img": "assets/p-pistachiolatte.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 10,
+    "name": "Belgian Hot Chocolate",
+    "cat": "hot",
+    "price": 110,
+    "desc": "Real couverture chocolate melted into hot milk, no powder involved. Served with a spoon and one vanilla marshmallow.",
+    "specs": [
+      "No coffee",
+      "Milk: Whole",
+      "Served 10 oz"
+    ],
+    "img": "assets/p-hotchoc.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 11,
+    "name": "English Breakfast Tea",
+    "cat": "hot",
+    "price": 55,
+    "desc": "Loose-leaf Assam blend, brewed in a pot and left on the table so the second cup is still yours.",
+    "specs": [
+      "Loose leaf",
+      "Milk on request",
+      "Pot for two"
+    ],
+    "img": "assets/p-tea.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 12,
+    "name": "Mint & Honey Tea",
+    "cat": "hot",
+    "price": 60,
+    "desc": "Fresh mint steeped in boiling water with local honey, poured into a small cup the way Cairo takes it.",
+    "specs": [
+      "Fresh mint",
+      "Local honey",
+      "Served hot"
+    ],
+    "img": "assets/p-minttea.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 13,
+    "name": "Cinnamon Sahlab",
+    "cat": "hot",
+    "price": 75,
+    "desc": "The thick winter drink: milk, sahlab and a drop of orange blossom, dusted with cinnamon and pistachio.",
+    "specs": [
+      "Contains dairy",
+      "No coffee",
+      "Served 8 oz"
+    ],
+    "img": "assets/p-sahlab.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 14,
+    "name": "Iced Brown Sugar Latte",
+    "cat": "iced",
+    "price": 120,
+    "desc": "Espresso shaken with brown sugar syrup, poured over cold milk and a full glass of ice.",
+    "specs": [
+      "Roast: Medium",
+      "Milk: Whole",
+      "Served 14 oz"
+    ],
+    "img": "assets/p-brownsugar.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 15,
+    "name": "Slow-Steeped Cold Brew",
+    "cat": "iced",
+    "price": 115,
+    "desc": "Eighteen hours cold-steeped and served black over one clear block of ice. No dilution, no shortcut.",
+    "specs": [
+      "Roast: Dark",
+      "No milk",
+      "Served 16 oz"
+    ],
+    "img": "assets/p-coldbrew.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 16,
+    "name": "Honey Cinnamon Iced Latte",
+    "cat": "iced",
+    "price": 125,
+    "desc": "Wildflower honey and cinnamon stirred into cold brew, topped with oat milk and a dusting of the same spice.",
+    "specs": [
+      "Roast: Medium",
+      "Milk: Oat",
+      "Served 14 oz"
+    ],
+    "img": "assets/p-honey.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 17,
+    "name": "Iced Spanish Latte",
+    "cat": "iced",
+    "price": 130,
+    "desc": "Condensed milk at the bottom, espresso on top, ice in between. Stir it yourself and watch the layers fold.",
+    "specs": [
+      "Roast: Medium",
+      "Milk: Condensed",
+      "Served 14 oz"
+    ],
+    "img": "assets/p-icedspanish.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 18,
+    "name": "Iced Americano",
+    "cat": "iced",
+    "price": 85,
+    "desc": "A long black over ice, pulled fresh and poured in front of you. The cheapest way to taste this week’s roast.",
+    "specs": [
+      "Roast: Rotating",
+      "No milk",
+      "Served 16 oz"
+    ],
+    "img": "assets/p-icedamericano.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 19,
+    "name": "Iced Pistachio Latte",
+    "cat": "iced",
+    "price": 135,
+    "desc": "Pistachio cream, espresso and cold milk over ice, with crushed nuts pressed around the rim of the cup.",
+    "specs": [
+      "Roast: Medium",
+      "Milk: Whole",
+      "Served 14 oz"
+    ],
+    "img": "assets/p-icedpistachio.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 20,
+    "name": "Iced Matcha Latte",
+    "cat": "iced",
+    "price": 140,
+    "desc": "Ceremonial matcha whisked to order and poured over cold milk. Grassy, bright, barely sweet.",
+    "specs": [
+      "No coffee",
+      "Milk: Whole",
+      "Served 14 oz"
+    ],
+    "img": "assets/p-matcha.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 21,
+    "name": "Salted Caramel Frappé",
+    "cat": "iced",
+    "price": 145,
+    "desc": "Blended espresso, caramel and milk, finished with whipped cream and a pinch of flaked salt on top.",
+    "specs": [
+      "Blended",
+      "Milk: Whole",
+      "Served 16 oz"
+    ],
+    "img": "assets/p-caramelfrappe.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 22,
+    "name": "Mocha Frappé",
+    "cat": "iced",
+    "price": 145,
+    "desc": "Dark chocolate, espresso and ice blended thick, with cocoa dusted over the cream.",
+    "specs": [
+      "Blended",
+      "Milk: Whole",
+      "Served 16 oz"
+    ],
+    "img": "assets/p-mochafrappe.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 23,
+    "name": "Iced Mocha",
+    "cat": "iced",
+    "price": 125,
+    "desc": "Chocolate and espresso over ice with cold milk, stirred just enough to marble the cup.",
+    "specs": [
+      "Roast: Dark",
+      "Milk: Whole",
+      "Served 14 oz"
+    ],
+    "img": "assets/p-icedmocha.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 24,
+    "name": "Passion Fruit Iced Tea",
+    "cat": "iced",
+    "price": 95,
+    "desc": "Brewed black tea, fresh passion fruit and a squeeze of lime. Sharp enough for a hot afternoon.",
+    "specs": [
+      "No coffee",
+      "No milk",
+      "Served 16 oz"
+    ],
+    "img": "assets/p-passiontea.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 25,
+    "name": "Hibiscus & Mint Cooler",
+    "cat": "iced",
+    "price": 85,
+    "desc": "Karkadeh steeped cold overnight with mint and a little sugar. Deep red, served tall and very cold.",
+    "specs": [
+      "No coffee",
+      "Caffeine free",
+      "Served 16 oz"
+    ],
+    "img": "assets/p-hibiscus.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 26,
+    "name": "Sparkling Lemon & Rosemary",
+    "cat": "iced",
+    "price": 90,
+    "desc": "Hand-pressed lemon, soda and a sprig of rosemary pressed against the inside of the cup.",
+    "specs": [
+      "No coffee",
+      "Sparkling",
+      "Served 14 oz"
+    ],
+    "img": "assets/p-lemonrosemary.webp",
+    "sizes": [
+      {
+        "id": "regular",
+        "name": "Regular",
+        "extra": 0
+      },
+      {
+        "id": "large",
+        "name": "Large",
+        "extra": 15
+      }
+    ],
+    "extras": [
+      {
+        "id": "oat",
+        "name": "Oat milk",
+        "extra": 10
+      },
+      {
+        "id": "shot",
+        "name": "Extra shot",
+        "extra": 15
+      }
+    ],
+    "cup": true
+  },
+  {
+    "id": 27,
+    "name": "Pistachio Cheesecake",
+    "cat": "dessert",
+    "price": 140,
+    "desc": "Baked cream cheese on a crushed biscuit base, swirled with pistachio cream and toasted nuts.",
+    "specs": [
+      "Baked daily",
+      "Contains nuts",
+      "One slice"
+    ],
+    "img": "assets/p-pistachio.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 28,
+    "name": "Rose Pistachio Dome",
+    "cat": "dessert",
+    "price": 150,
+    "desc": "Pistachio mousse under a thin rose glaze on a chocolate shell. The one that photographs itself.",
+    "specs": [
+      "Chilled",
+      "Contains nuts",
+      "One piece"
+    ],
+    "img": "assets/p-rose.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 29,
+    "name": "Salted Fudge Brownie",
+    "cat": "dessert",
+    "price": 95,
+    "desc": "Dense dark chocolate with a fudge centre and flaked sea salt. Warmed on request, always with a fork.",
+    "specs": [
+      "Warmed on request",
+      "Contains gluten",
+      "One square"
+    ],
+    "img": "assets/p-brownie.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 30,
+    "name": "Strawberry Swirl Cheesecake",
+    "cat": "dessert",
+    "price": 135,
+    "desc": "Vanilla cheesecake rippled with strawberry compote on a butter base, with a fresh berry on top.",
+    "specs": [
+      "Chilled",
+      "Contains dairy",
+      "One slice"
+    ],
+    "img": "assets/p-strawberry.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 31,
+    "name": "Classic Tiramisu",
+    "cat": "dessert",
+    "price": 130,
+    "desc": "Savoiardi soaked in our own espresso, mascarpone and cocoa. Made in the morning, cut in the afternoon.",
+    "specs": [
+      "Contains coffee",
+      "Contains dairy",
+      "One slice"
+    ],
+    "img": "assets/p-tiramisu.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 32,
+    "name": "Basque Burnt Cheesecake",
+    "cat": "dessert",
+    "price": 145,
+    "desc": "Baked hot until the top caramelises and the middle stays loose. One slice is usually not enough.",
+    "specs": [
+      "Baked daily",
+      "Contains dairy",
+      "One slice"
+    ],
+    "img": "assets/p-basque.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 33,
+    "name": "Biscoff Cheesecake",
+    "cat": "dessert",
+    "price": 140,
+    "desc": "No-bake cheesecake on a spiced biscuit base, with a caramelised Biscoff layer and crushed crumbs.",
+    "specs": [
+      "Chilled",
+      "Contains gluten",
+      "One slice"
+    ],
+    "img": "assets/p-biscoff.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 34,
+    "name": "Chocolate Lava Cake",
+    "cat": "dessert",
+    "price": 120,
+    "desc": "Warm from the oven with a molten centre and cold vanilla cream on the side. Ten minutes, worth it.",
+    "specs": [
+      "Served warm",
+      "Contains gluten",
+      "One piece"
+    ],
+    "img": "assets/p-lava.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 35,
+    "name": "Lemon Tart",
+    "cat": "dessert",
+    "price": 105,
+    "desc": "Sharp lemon curd in a sweet shortcrust shell, torched on top. Best with a flat white.",
+    "specs": [
+      "Baked daily",
+      "Contains gluten",
+      "One tart"
+    ],
+    "img": "assets/p-lemontart.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 36,
+    "name": "Carrot & Walnut Cake",
+    "cat": "dessert",
+    "price": 100,
+    "desc": "Two layers, cream cheese frosting, toasted walnuts. Cut thick, the way cake should be cut.",
+    "specs": [
+      "Contains nuts",
+      "Contains gluten",
+      "One slice"
+    ],
+    "img": "assets/p-carrotcake.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 37,
+    "name": "Banana Bread",
+    "cat": "dessert",
+    "price": 85,
+    "desc": "Baked every morning with over-ripe bananas and a handful of walnuts. Toasted and buttered if you ask.",
+    "specs": [
+      "Baked at 7 AM",
+      "Contains nuts",
+      "One slice"
+    ],
+    "img": "assets/p-banana.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 38,
+    "name": "Om Ali with Pistachio",
+    "cat": "dessert",
+    "price": 120,
+    "desc": "Our take on the Egyptian classic: puff pastry, milk, cream and pistachio, baked until the top blisters.",
+    "specs": [
+      "Served warm",
+      "Contains nuts",
+      "One ramekin"
+    ],
+    "img": "assets/p-omali.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 39,
+    "name": "Vanilla Crème Brûlée",
+    "cat": "dessert",
+    "price": 110,
+    "desc": "Tahitian vanilla custard under a sugar crust cracked at the table. Tapped with a spoon, not a fork.",
+    "specs": [
+      "Chilled",
+      "Contains dairy",
+      "One ramekin"
+    ],
+    "img": "assets/p-brulee.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 40,
+    "name": "Butter Croissant",
+    "cat": "bakery",
+    "price": 65,
+    "desc": "Twenty-seven layers of French butter, proved overnight and baked at seven. Best before ten.",
+    "specs": [
+      "Baked at 7 AM",
+      "Contains gluten",
+      "One piece"
+    ],
+    "img": "assets/p-croissant.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 41,
+    "name": "Almond Croissant",
+    "cat": "bakery",
+    "price": 80,
+    "desc": "Yesterday’s croissant soaked in syrup, filled with almond cream and covered in toasted flakes.",
+    "specs": [
+      "Baked at 7 AM",
+      "Contains nuts",
+      "One piece"
+    ],
+    "img": "assets/p-almond.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 42,
+    "name": "Cinnamon Morning Bun",
+    "cat": "bakery",
+    "price": 75,
+    "desc": "Laminated dough rolled with cinnamon sugar and orange zest, finished with a thin vanilla glaze.",
+    "specs": [
+      "Baked at 7 AM",
+      "Contains gluten",
+      "One piece"
+    ],
+    "img": "assets/p-cinnamon.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 43,
+    "name": "Cardamom Bun",
+    "cat": "bakery",
+    "price": 78,
+    "desc": "A Swedish-style knot scented with cardamom and brushed with light syrup while it is still warm.",
+    "specs": [
+      "Baked at 7 AM",
+      "Contains gluten",
+      "One piece"
+    ],
+    "img": "assets/p-cardamom.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 44,
+    "name": "Pain au Chocolat",
+    "cat": "bakery",
+    "price": 75,
+    "desc": "Two batons of dark chocolate wrapped in the same laminated dough as our croissant.",
+    "specs": [
+      "Baked at 7 AM",
+      "Contains gluten",
+      "One piece"
+    ],
+    "img": "assets/p-painchoc.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 45,
+    "name": "Za’atar & Cheese Danish",
+    "cat": "bakery",
+    "price": 70,
+    "desc": "A savoury Danish with green za’atar, white cheese and a drizzle of olive oil. Warm it up.",
+    "specs": [
+      "Baked at 7 AM",
+      "Contains dairy",
+      "One piece"
+    ],
+    "img": "assets/p-zaatar.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 46,
+    "name": "Cheddar & Chive Scone",
+    "cat": "bakery",
+    "price": 65,
+    "desc": "Sharp cheddar and fresh chives, baked tall and split warm with salted butter.",
+    "specs": [
+      "Baked at 7 AM",
+      "Contains dairy",
+      "One piece"
+    ],
+    "img": "assets/p-scone.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 47,
+    "name": "Chocolate Chip Cookie",
+    "cat": "bakery",
+    "price": 45,
+    "desc": "Brown butter, dark chocolate chips and a crackled top. Soft in the middle, salted at the edge.",
+    "specs": [
+      "Baked daily",
+      "Contains gluten",
+      "One cookie"
+    ],
+    "img": "assets/p-cccookie.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 48,
+    "name": "Double Chocolate Cookie",
+    "cat": "bakery",
+    "price": 50,
+    "desc": "Cocoa dough, chocolate chunks, a little sea salt. For people who say they don’t want dessert.",
+    "specs": [
+      "Baked daily",
+      "Contains gluten",
+      "One cookie"
+    ],
+    "img": "assets/p-choccookie.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 49,
+    "name": "Banana Walnut Muffin",
+    "cat": "bakery",
+    "price": 55,
+    "desc": "Made from the same bananas as the bread, with toasted walnuts folded through the batter.",
+    "specs": [
+      "Baked at 7 AM",
+      "Contains nuts",
+      "One muffin"
+    ],
+    "img": "assets/p-bananamuffin.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 50,
+    "name": "Blueberry Muffin",
+    "cat": "bakery",
+    "price": 55,
+    "desc": "Buttermilk batter, wild blueberries, a sugar crust that cracks when you tear it open.",
+    "specs": [
+      "Baked at 7 AM",
+      "Contains gluten",
+      "One muffin"
+    ],
+    "img": "assets/p-blueberry.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 51,
+    "name": "Rosemary Focaccia",
+    "cat": "bakery",
+    "price": 60,
+    "desc": "Olive oil, sea salt and rosemary, baked in a tray and cut warm into thick fingers.",
+    "specs": [
+      "Baked at 7 AM",
+      "Contains gluten",
+      "One piece"
+    ],
+    "img": "assets/p-focaccia.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  },
+  {
+    "id": 52,
+    "name": "Spinach & Feta Puff",
+    "cat": "bakery",
+    "price": 65,
+    "desc": "Spinach, feta and nutmeg folded into puff pastry and baked until it shatters when you bite it.",
+    "specs": [
+      "Baked at 7 AM",
+      "Contains dairy",
+      "One piece"
+    ],
+    "img": "assets/p-spinachpuff.webp",
+    "sizes": [],
+    "extras": [],
+    "cup": false
+  }
+]

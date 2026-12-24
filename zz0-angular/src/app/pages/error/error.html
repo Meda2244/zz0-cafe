@@ -1,0 +1,8 @@
+<div class="wrap page-head center">
+  <h1>{{ title() }}</h1>
+  <p class="sub">{{ message() }}</p>
+  <div class="bk-actions" style="justify-content:center">
+    <a class="btn dark" routerLink="/home">Back to the cafe</a>
+    @if (reason() === 'forbidden') { <a class="btn line" routerLink="/auth/login">Sign in</a> }
+  </div>
+</div>

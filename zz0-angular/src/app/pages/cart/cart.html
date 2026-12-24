@@ -1,0 +1,29 @@
+<div class="wrap page-head">
+  <p class="eyebrow">Your order</p>
+  <h1>Your cart</h1>
+  <p class="sub">{{ cart.count() }} items</p>
+</div>
+
+<div class="wrap">
+  @if (cart.items().length) {
+    <div class="sum-panel">
+      @for (line of cart.items(); track line.key) {
+        <div class="adm-row">
+          <div><b>{{ line.name }}</b><br><span class="muted" style="font-size:11.5px">EGP {{ line.price }} each</span></div>
+          <div class="stepper">
+            <button type="button" (click)="cart.setQuantity(line, line.qty - 1)">&#8722;</button>
+            <b>{{ line.qty }}</b>
+            <button type="button" (click)="cart.setQuantity(line, line.qty + 1)">+</button>
+          </div>
+        </div>
+      }
+      <div class="totals grand"><span>Total payable</span><span>EGP {{ cart.total() }}</span></div>
+      <div class="bk-actions">
+        <a class="btn line" routerLink="/menu">Continue shopping</a>
+        <a class="btn dark" routerLink="/checkout">Checkout</a>
+      </div>
+    </div>
+  } @else {
+    <div class="rec-empty">Your cart is empty. <a routerLink="/menu">Open the menu</a></div>
+  }
+</div>

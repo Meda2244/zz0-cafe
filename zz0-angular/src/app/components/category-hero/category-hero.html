@@ -1,0 +1,19 @@
+<section class="section calling-sec">
+  <div class="wrap">
+    @if (front(); as item) {
+      <div class="call-card">
+        <div class="call-media"><img [src]="item.img" [alt]="item.name"></div>
+        <div class="call-body">
+          <p class="eyebrow">{{ item.cat }} · on the bar now</p>
+          <h2>{{ item.name }}</h2>
+          <p class="sub">{{ item.desc }}</p>
+          <div class="card-actions" style="display:flex;gap:8px;margin-top:12px">
+            <button class="btn line sm" type="button" (click)="prev()">&larr;</button>
+            <button class="btn dark sm" type="button" (click)="cart.add(item)">Add to cart</button>
+            <button class="btn line sm" type="button" (click)="next()">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</section>
